@@ -1,10 +1,10 @@
 Welcome to the wiki_snapdragon_flight wiki!
 
 
-#Detailed instruction on setting up Snapdragon board
+## Detailed instruction on setting up Snapdragon board
 https://github.com/tdinesh/snavquad_interface
 
-# Connect to mrsl_mast network using the Ethernet cables near Vicon table
+## Connect to mrsl_mast network using the Ethernet cables near Vicon table
 
 # SSH using mav id X. Password is linaro.
 ```
@@ -30,10 +30,12 @@ sudo -s
 #On host computer
 export ROS_MASTER_URI=http://dragonflyXX:11311
 
-#This assumes you have quadrotor_control package in your ROS workspace and sourced.
+## This assumes you have quadrotor_control package in your ROS workspace and sourced.
 rosrun rqt_mav_manager rqt_mav_manager
 
-#Motors ON, take OFF and fly to infinity...
+## Flight
+Motors ON, take OFF and fly to infinity...
 
-#The tmux session has a kill tab. Click on it, following command is autocompleted for conviniece in the tab already. Type the session name 'tmux-snav', Enter to kill all process. DON'T do it while MAV is in air.
-tmux kill-session -t tmux_snav
+## Kill the demo session
+The tmux session has a kill tab. Click on it, following command is autocompleted for conviniece in the tab already. Type the session name 'tmux-tag', Enter to kill all process. DON'T do it while MAV is in air.
+tmux kill-session -t tmux_tag
