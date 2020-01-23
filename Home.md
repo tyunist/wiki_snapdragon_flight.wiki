@@ -12,6 +12,12 @@ ssh linaro@dragonflyX
 ```
 For example, ssh linaro@dragonfly3
 
+* Debug: in case (for Ubuntu 18.04) Hostname not resolving https://bugs.launchpad.net/ubuntu/+source/systemd/+bug/1624320
+```
+sudo rm /etc/resolv.conf
+sudo ln -s /run/systemd/resolve/resolv.conf /etc/resolv.conf
+```
+
 * You can copy your ssh public key to the mav to avoid typing password everytime. This assumes you have generated a ssh public key for your PC.
 ssh-copy-id linaro@dragonflyX
 
