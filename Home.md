@@ -15,6 +15,8 @@ For example, ssh linaro@dragonfly3
 * You can copy your ssh public key to the mav to avoid typing password everytime. This assumes you have generated a ssh public key for your PC.
 ssh-copy-id linaro@dragonflyX
 
+
+
 # Copy the tmux_tag.sh to the MAV. Some might already have it
 scp tmux_tag.sh linaro@dragonflyX:
 
@@ -39,3 +41,8 @@ Motors ON, take OFF and fly to infinity...
 ## Kill the demo session
 The tmux session has a kill tab. Click on it, following command is autocompleted for conviniece in the tab already. Type the session name 'tmux-tag', Enter to kill all process. DON'T do it while MAV is in air.
 tmux kill-session -t tmux_tag
+
+# Kill the drone
+```
+sudo shutdown -h now 
+```
